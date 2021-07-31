@@ -1,1 +1,1 @@
-Skeleton Spawner
+![](https://imgur.com/a/XLmE4hF)Skeleton Spawner
